@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "279007478747",
+    "firebase_url": "https://voltway-82fe7-default-rtdb.firebaseio.com",
+    "project_id": "voltway-82fe7",
+    "storage_bucket": "voltway-82fe7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:279007478747:android:46c0ed04914714cd6e5dfe",
+        "android_client_info": {
+          "package_name": "com.example.voltway"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_-xXTR8ckaa6MmIBUF8wnDFcXhZ6wyuI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
